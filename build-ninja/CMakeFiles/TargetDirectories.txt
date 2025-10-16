@@ -1,0 +1,4 @@
+C:/Users/ACER/Desktop/Kursova_1lab_Lokotosh/build-ninja/CMakeFiles/calculator.dir
+C:/Users/ACER/Desktop/Kursova_1lab_Lokotosh/build-ninja/CMakeFiles/calculator_app.dir
+C:/Users/ACER/Desktop/Kursova_1lab_Lokotosh/build-ninja/CMakeFiles/edit_cache.dir
+C:/Users/ACER/Desktop/Kursova_1lab_Lokotosh/build-ninja/CMakeFiles/rebuild_cache.dir
